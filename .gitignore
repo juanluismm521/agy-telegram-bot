@@ -25,8 +25,6 @@ build/
 *.db
 *.sqlite
 *.sqlite3
-*.db-shm
-*.db-wal
 data/
 
 # IDE
@@ -43,3 +41,86 @@ Thumbs.db
 # Logs
 *.log
 logs/
+
+# Códigos QR de uso local
+[qQ][rR]*.[pP][nN][gG]
+[qQ][rR]*.svg
+[qQ][rR]*.jpg
+[qQ][rR]*.jpeg
+[qQ][rR]*.webp
+[qQ][rR]*.pdf
+/qr/
+/qrs/
+
+# Credenciales y configuración local
+!.env.sample
+.envrc
+.envrc.*
+.git-credentials
+.npmrc
+*.env
+*.env.local
+*.env.production
+*.env.staging
+.npmrc.local
+.pypirc
+.netrc
+.secrets/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+credentials.json
+client_secret*.json
+service-account*.json
+*firebase-adminsdk*.json
+token.json
+token.txt
+cookies.txt
+cookies.json
+*.session
+*.session-journal
+.mcp.json
+mcp.json
+
+# Datos de ejecución, volcados y copias locales
+*.sqlite-*
+*.sqlite3-*
+*.db-*
+*.sql.gz
+*.dump
+*.bak
+*.tmp
+*.har
+backups/
+.pytest_cache/
+node_modules/
+
+# Espacios de trabajo y ajustes personales
+.codex/
+.claude/settings.local.json
+.claude/worktrees/
+.vercel/
+
+# Copias de seguridad y archivos temporales
+*.db.bak*
+*.backup
+*.sql.bz2
+*.sql.xz
+*.sql.zst
+*.sql.zip
+*.tar.gz
+*.tar.bz2
+*.tgz
+*.old
+*.orig
+*.rej
+*.log.*
+/.ssh/
+/.aws/
+/.config/gh/
+/*.zip
